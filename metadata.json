@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager",
+  "description": "A clean, responsive task management application with local storage persistence, featuring task prioritization, category tagging, filtering, and visual progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
